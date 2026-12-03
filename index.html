@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a9d5c5">
+  <meta name="description" content="Diletto Pastelería artesanal: tortas, postres, dulces y pedidos especiales.">
+  <title>Diletto | Pastelería artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn mobile-menu" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <a class="brand" href="#inicio" aria-label="Diletto inicio"><span class="brand-mark">diletto</span><small>PASTELERÍA ARTESANAL</small></a>
+    <nav class="desktop-nav" id="mainNav">
+      <a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#pedidos">Pide aquí</a><a href="#local">Local</a><a href="#resenas">Reseñas</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn" href="#cuenta" aria-label="Mi cuenta">♙</a>
+      <button class="icon-btn cart-trigger" id="cartOpen" aria-label="Carrito">🛒<span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page active" id="inicio">
+      <div class="hero">
+        <div class="hero-copy"><span class="eyebrow">HECHO CON AMOR</span><h1>Pasteles y postres<br><em>artesanales</em></h1><p>Pequeños momentos, grandes delicias. Descubre el sabor de lo hecho en casa.</p><a class="btn" href="#pedidos">Pedir ahora <span>→</span></a></div>
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1200&q=85" alt="Pastel artesanal decorado">
+      </div>
+      <section class="section">
+        <div class="section-heading"><span class="eyebrow">NUESTROS FAVORITOS</span><h2>Los más vendidos</h2><p>Los favoritos de quienes ya probaron Diletto.</p></div>
+        <div class="product-grid" id="bestSellers"></div>
+      </section>
+      <section class="section categories-section">
+        <div class="section-heading"><span class="eyebrow">DESCUBRE EL MENÚ</span><h2>Nuestros productos</h2></div>
+        <div class="category-grid">
+          <a class="category-card cat-one" href="#pedidos"><span>Pasteles y postres</span></a>
+          <a class="category-card cat-two" href="#pedidos"><span>Helados</span></a>
+          <a class="category-card cat-three" href="#pedidos"><span>Dulces</span></a>
+          <a class="category-card cat-four" href="#pedidos"><span>Salados</span></a>
+          <a class="category-card cat-five" href="#pedidos"><span>Pack especiales</span></a>
+        </div>
+      </section>
+      <section class="quote-band"><span>“</span><p>Preparamos cada detalle para endulzar tus grandes momentos.</p><span class="signature">Diletto ♡</span></section>
+    </section>
+
+    <section class="page" id="nosotros">
+      <div class="page-heading"><span class="eyebrow">NUESTRA ESENCIA</span><h1>Nosotros</h1><p>Una historia hecha de ingredientes frescos, creatividad y mucho cariño.</p></div>
+      <div class="story-gallery">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=80" alt="Preparación de pastelería">
+        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=700&q=80" alt="Equipo trabajando">
+        <img class="wide" src="https://images.unsplash.com/photo-1559622214-f8a9850965bb?auto=format&fit=crop&w=1200&q=80" alt="Postres artesanales">
+        <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=700&q=80" alt="Torta decorada">
+        <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=700&q=80" alt="Crema para postres">
+      </div>
+      <div class="story-text"><span class="eyebrow">NUESTRA HISTORIA</span><h2>Un dulce comienzo</h2><p>En Diletto creemos que los mejores recuerdos también tienen sabor. Por eso elaboramos nuestros productos con dedicación, cuidando cada ingrediente y cada acabado para acompañarte en tus celebraciones y en tus días cotidianos.</p><h3>Lo que nos distingue</h3><p>Combinamos recetas que nos inspiran con ideas nuevas, ingredientes seleccionados y una atención cercana. Cada pedido se prepara con el mismo cariño, desde un pequeño antojo hasta una torta para una ocasión especial.</p></div>
+      <div class="values"><div><b>♡</b><h3>Hecho artesanalmente</h3><p>Detalles preparados con dedicación.</p></div><div><b>✿</b><h3>Ingredientes elegidos</h3><p>Calidad y sabor en cada bocado.</p></div><div><b>✧</b><h3>Momentos felices</h3><p>Un toque dulce para compartir.</p></div></div>
+    </section>
+
+    <section class="page" id="pedidos">
+      <div class="page-heading compact"><span class="eyebrow">ELIGE TU ANTOJO</span><h1>Pide aquí</h1><p>Encuentra tu favorito y agrégalo al pedido.</p></div>
+      <div class="catalog-tools"><label class="search-box">⌕ <input id="searchInput" placeholder="Buscar tortas, helados, dulces..."></label><div class="chips" id="categoryChips"><button class="chip selected" data-category="Todos">Todos</button><button class="chip" data-category="Tortas y postres">Tortas y postres</button><button class="chip" data-category="Helados">Helados</button><button class="chip" data-category="Dulces">Dulces</button><button class="chip" data-category="Salados">Salados</button><button class="chip" data-category="Packs">Packs</button></div></div>
+      <div class="catalog-layout"><div class="catalog-list" id="catalogList"></div><aside class="mini-cart"><h3>Tu pedido <span id="miniCount">0</span></h3><div id="miniCartItems"><p class="muted">Aún no agregaste productos.</p></div><div class="mini-total"><span>Total</span><b id="miniTotal">S/ 0.00</b></div><a href="#tipo-orden" class="btn full">Continuar pedido</a></aside></div>
+    </section>
+
+    <section class="page" id="producto">
+      <div class="back-row"><a href="#pedidos">← Volver al menú</a></div><div class="detail-layout" id="productDetail"></div>
+    </section>
+
+    <section class="page" id="calendario">
+      <div class="page-heading"><span class="eyebrow">ORGANIZA TU MOMENTO</span><h1>Calendario</h1><p>Selecciona la fecha en la que deseas recibir tu pedido.</p></div>
+      <div class="calendar-card"><div class="calendar-top"><button id="prevMonth" class="icon-btn">‹</button><h2 id="monthLabel"></h2><button id="nextMonth" class="icon-btn">›</button></div><div class="calendar-grid" id="calendarGrid"></div><p class="selected-date" id="selectedDateLabel">Selecciona una fecha disponible.</p><a class="btn full" href="#tipo-orden">Aceptar fecha</a></div>
+    </section>
+
+    <section class="page" id="tipo-orden">
+      <div class="page-heading compact"><span class="eyebrow">UN ÚLTIMO PASO</span><h1>Tipo de orden</h1><p>Cuéntanos cómo quieres recibir tu pedido.</p></div>
+      <div class="checkout-layout"><form id="checkoutForm" class="form-card"><div class="choice-tabs"><button type="button" class="choice active" data-delivery="delivery">Delivery</button><button type="button" class="choice" data-delivery="pickup">Recojo en local</button></div><h3>Detalles de factura</h3><label>Nombre y apellidos<input required name="name" placeholder="Tu nombre completo"></label><label>Número de celular<input required name="phone" type="tel" placeholder="999 999 999"></label><label>DNI / RUC<input name="document" placeholder="Documento"></label><label>Correo electrónico<input required name="email" type="email" placeholder="correo@ejemplo.com"></label><div id="deliveryFields"><h3>Detalles de envío</h3><label>Distrito<input name="district" placeholder="Tu distrito"></label><label>Dirección<input name="address" placeholder="Calle, número, referencia"></label></div><label>Fecha de entrega<input id="checkoutDate" name="date" readonly placeholder="Selecciona en calendario"></label><a class="text-link" href="#calendario">Elegir fecha en calendario →</a><label>Notas del pedido<textarea name="notes" rows="3" placeholder="Dedicatoria, indicaciones o detalles adicionales"></textarea></label><button class="btn full" type="submit">Confirmar pedido</button></form><aside class="order-summary"><h3>Su pedido</h3><div id="checkoutItems"></div><div class="summary-line"><span>Total de pago</span><b id="checkoutTotal">S/ 0.00</b></div><p class="muted tiny">El pedido se confirmará al enviar el formulario. En esta demostración no se procesa ningún pago.</p></aside></div>
+    </section>
+
+    <section class="page" id="local">
+      <div class="page-heading"><span class="eyebrow">VEN A VISITARNOS</span><h1>Local</h1><p>Nos encantará atenderte.</p></div>
+      <div class="location-card"><div><span class="eyebrow">DILETTO PASTELERÍA</span><h2>Ubicación</h2><p>Visítanos y descubre nuestras delicias recién preparadas.</p><p>⌖ Lima, Perú</p><p>◷ Lunes a sábado · 9:00 a. m. – 7:00 p. m.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=pasteleria+Lima+Peru" target="_blank" rel="noreferrer">Ver en Google Maps</a></div><div class="map-art"><div class="map-road road-a"></div><div class="map-road road-b"></div><div class="map-road road-c"></div><div class="map-pin">♥<small>Diletto</small></div><span class="map-label label-a">Parque</span><span class="map-label label-b">Av. Principal</span></div></div>
+      <div class="coverage"><h2>Cobertura del despacho</h2><p>Coordinamos entregas en distintos distritos de Lima. La cobertura y el costo de envío se confirman al coordinar tu pedido.</p></div>
+    </section>
+
+    <section class="page" id="resenas">
+      <div class="page-heading"><span class="eyebrow">LO QUE DICEN DE NOSOTROS</span><h1>Reseñas</h1><p>Experiencias dulces que nos inspiran a seguir.</p></div>
+      <div class="review-list" id="reviewList"></div>
+      <form class="review-form form-card" id="reviewForm"><h2>Comparte tu experiencia</h2><label>Tu nombre<input required name="reviewer" placeholder="Nombre"></label><label>Tu reseña<textarea required name="review" rows="3" placeholder="¿Qué te pareció?"></textarea></label><label>Calificación<select name="rating"><option value="5">★★★★★ - Excelente</option><option value="4">★★★★ - Muy bueno</option><option value="3">★★★ - Bueno</option></select></label><button class="btn" type="submit">Enviar reseña</button></form>
+    </section>
+
+    <section class="page account-page" id="cuenta">
+      <div class="account-card"><a class="brand large" href="#inicio"><span class="brand-mark">diletto</span><small>PASTELERÍA ARTESANAL</small></a><h1>Iniciar sesión</h1><p>Ingresa a tu cuenta para continuar.</p><form id="loginForm"><label>Correo electrónico<input type="email" required placeholder="correo@ejemplo.com"></label><label>Contraseña<input type="password" required placeholder="Tu contraseña"></label><button class="btn full">Iniciar sesión</button></form><p class="account-switch">¿No tienes una cuenta? <a href="#registro">Regístrate</a></p></div>
+    </section>
+    <section class="page account-page" id="registro">
+      <div class="account-card"><a class="brand large" href="#inicio"><span class="brand-mark">diletto</span><small>PASTELERÍA ARTESANAL</small></a><h1>Regístrate</h1><form id="registerForm"><label>Nombres y apellidos<input required placeholder="Tu nombre"></label><label>Correo electrónico<input type="email" required placeholder="correo@ejemplo.com"></label><label>Contraseña<input type="password" required minlength="6" placeholder="Mínimo 6 caracteres"></label><label>Confirma tu contraseña<input type="password" required minlength="6" placeholder="Repite tu contraseña"></label><button class="btn full">Crear cuenta</button></form><p class="account-switch">¿Ya tienes una cuenta? <a href="#cuenta">Inicia sesión</a></p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">diletto</span><small>PASTELERÍA ARTESANAL</small></a><p>Hecho con amor, para compartir momentos especiales.</p><div class="footer-links"><a href="#nosotros">Nosotros</a><a href="#pedidos">Menú</a><a href="#local">Local</a><a href="#resenas">Reseñas</a></div><small>© <span id="year"></span> Diletto. Proyecto demostrativo.</small></footer>
+
+  <div class="cart-drawer-backdrop" id="cartBackdrop"></div><aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><h2>Tu carrito</h2><button class="icon-btn" id="cartClose">✕</button></div><div id="drawerItems"></div><div class="drawer-bottom"><div class="mini-total"><span>Total</span><b id="drawerTotal">S/ 0.00</b></div><a href="#tipo-orden" class="btn full" id="drawerCheckout">Continuar</a></div></aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
