@@ -2,10 +2,6 @@
 
 Proyecto web responsive basado en las pantallas de referencia compartidas.
 
-## Cómo abrirlo
-1. Descomprime `diletto-pasteleria.zip`.
-2. Abre la carpeta `diletto-pasteleria` en Visual Studio Code.
-3. Abre `index.html` en tu navegador. Recomendado: instalar la extensión **Live Server** en VS Code y seleccionar **Open with Live Server**.
 
 ## Archivos
 - `index.html`: estructura y secciones de la web.
